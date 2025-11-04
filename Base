@@ -1,0 +1,23 @@
+/* Cave replacement Code
+
+width: 260
+height: 60
+first one controls nesting/empty cave slot looks*/ 
+
+div.cave-grid>img {
+        content: url('https://i.postimg.cc/dVWQ0WFp/22-ezgif-com-resize.gif')!important; }
+
+a[href$="180449"]>div.cave-grid>img {
+        content: url('https://i.postimg.cc/59kmwJ32/44-ezgif-com-resize.gif')!important; }
+a[href$="178395"]>div.cave-grid>img {
+        content: url('https://i.postimg.cc/RZbkJyYr/55-ezgif-com-resize.gif')!important; }
+a[href$="145801"]>div.cave-grid>img {
+        content: url('https://i.postimg.cc/gJwBhH7g/tumblr-ad60301b7b221a1b4c01595631b20952-733bd066-640-ezgif-com-resize.gif')!important; }
+a[href$="331767"]>div.cave-grid>img {
+        content: url('https://i.postimg.cc/rmpRZdJR/77-ezgif-com-resize.gif')!important; }
+
+a[href$="unsorted.php?id=207775"]>div.cave-grid>img{
+	content: url('https://i.postimg.cc/CMBswtGB/11-ezgif-com-resize.gif')!important;}
+
+a[href*="lionoverview.php?id=207775"]>div.cave-grid>img {
+	content: url('https://i.postimg.cc/ZnF4zHjf/33-ezgif-com-resize.gif')!important;}
